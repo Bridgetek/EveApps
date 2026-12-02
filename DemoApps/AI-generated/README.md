@@ -1,13 +1,14 @@
 # AI-generated applications
 
-Source and bundled assets for the applications below. Each application deploys
-to `build-*/deploy/<target-name>`.
+Source and bundled assets for the applications below. See each application's
+README for its build output path.
 
 | Application | Target | Existing configuration |
 | --- | --- | --- |
 | EV_HMI | `DemoApp_EV_HMI` | BT817 emulator / IDM2040 RP2040, WVGA |
 | PatientMonitor | `DemoApp_PatientMonitor` | BT817 emulator / RP2040, WXGA |
 | CoffeeMachine | `DemoApp_CoffeeMachine` | BT817 emulator / RP2040, WXGA, external flash |
+| Evehicle | `evehicle` | BT817 emulator / IDM2040-7A RP2040, WVGA 800 x 480; host-embedded assets by default |
 
 Configure from the repository root and use separate build directories for the
 different display/module profiles. Existing build directories regenerate their

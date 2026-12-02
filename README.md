@@ -55,7 +55,8 @@ It should be noted that certain applications are specifically developed for part
     │    ├───AI-generated    | Additional evaluation demos
     │    │    ├───EV_HMI     | EV charging HMI demo
     │    │    ├───PatientMonitor | Patient-monitor UI demo
-    │    │    └───CoffeeMachine | Coffee-machine UI demo
+    │    │    ├───CoffeeMachine | Coffee-machine UI demo
+    │    │    └───Evehicle | Electric-vehicle dashboard demo
     │    
     ├───SampleApp
     │    ├───Animation       | Sample usage of animation 
@@ -74,8 +75,8 @@ It should be noted that certain applications are specifically developed for part
 ```
 
 See [AI-generated applications](DemoApps/AI-generated/README.md) for build
-instructions and configuration details for EV_HMI, PatientMonitor, and
-CoffeeMachine.
+instructions and configuration details for EV_HMI, PatientMonitor,
+CoffeeMachine, and Evehicle.
 
 Note:
 - For Eve registers and commands/instructions definition, user can find it at the file common/eve_hal/EVE_GpuDef.h and common/eve_hal/Eve_CoCmd.h.
@@ -183,7 +184,7 @@ $ cmake --build ./
 
 ## Support host platforms
 
-| Application        | MPSSE<br>PC |  FT4222<br>PC|   MM900|   MM930|  Emulator<br>PC | MM2040EV| 
+| Application        | MPSSE<br>PC |  FT4222<br>PC|   MM900|   MM930|  Emulator<br>PC | RP2040  |
 |--------------------|-------------|--------------| -------| -------|-----------------|---------|
 | DemoAudioPlayback  | .           | .            | .      | .      |.                |.        |
 | DemoCircleView     | .           | .            | .      | .      |.                |.        |
@@ -216,9 +217,13 @@ $ cmake --build ./
 | EV_HMI             | x           | x            | x      | x      |.                |.        |
 | PatientMonitor     | x           | x            | x      | x      |.                |.        |
 | CoffeeMachine      | x           | x            | x      | x      |.                |.        |
+| Evehicle           | x           | x            | x      | x      |.                |.        |
 | SampleApp          | .           | .            | .      | .      |.                |.        |
 x = unsupport
 . = support
+
+Evehicle's RP2040 target is the IDM2040-7A module with BT817
+(`PICO_BOARD=idm2040_7a`).
 
 </details>
 
@@ -261,6 +266,7 @@ x = unsupport
 | EV_HMI             |  x     | .     | x            |
 | PatientMonitor     |  x     | .     | x            |
 | CoffeeMachine      |  x     | .     | x            |
+| Evehicle           |  x     | BT817 only | x        |
 | SampleApp          |  .     | .     | .            |
 x = unsupport
 . = support
@@ -306,6 +312,7 @@ x = unsupport
 | EV_HMI             | x               |x                |.                |x                 |x              |
 | PatientMonitor     | x               |x                |x                |x                 |.              |
 | CoffeeMachine      | x               |x                |x                |x                 |.              |
+| Evehicle           | x               |x                |.                |x                 |x              |
 | SampleApp          | .               |.                |.                |x                 |x              |
 x = unsupport
 . = support
