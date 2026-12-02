@@ -46,7 +46,7 @@ The supplied configuration uses:
 The font was generated with EVE Asset Builder 4.5.0 from
 `DemoApps/UnicodeRuntime/Test/NotoSans/NotoSansCJK-Regular.ttf`, using the
 characters in `Assets/chinese-subset.txt`, 18-pixel extended format, L4,
-and an explicit space glyph. The EAB `.xfont`, `.glyph`, metadata and preview
+and an explicit space glyph. The EAB `.xfont`, `.glyph`, and preview
 are retained in `Assets`; `Src/PatientMonitorFontX.c` and
 `Src/PatientMonitorFontGlyph.c` embed the same data for both build targets.
 RAM_G reserves `[0, 5737)` for XFONT, `[16384, 180904)` for glyphs, and

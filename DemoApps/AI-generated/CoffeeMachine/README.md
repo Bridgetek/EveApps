@@ -242,6 +242,6 @@ The RAM_G allocation is:
 | Eight drink bitmap slots | `[479232, 1026560)` |
 | Free RAM_G | `[1026560, 1048576)` |
 
-Generated asset metadata and previews are under `Assets`. Flash offsets are
-recorded in `Test/Flash/BT81X_Flash.map` and
-`Hdr/CoffeeMachineAssets.h`.
+The original drink PNGs are under `Assets/Source/png_transparent`.
+The flash-image layout is recorded in `Test/Flash/BT81X_Flash.map`.
+Firmware offsets are in `Hdr/CoffeeMachineAssets.h`.
